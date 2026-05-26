@@ -10,9 +10,9 @@
 [![Last Updated](https://img.shields.io/badge/last%20updated-May%202026-blue?style=flat-square)](#)
 [![Reports](https://img.shields.io/badge/in--depth%20reports-39-orange?style=flat-square)](reports/)
 
-Autonomous research systems have gone from weekend experiments to NeurIPS Spotlight papers in under two years. This repository catalogues 40+ active projects across the full spectrum — lightweight literature scrapers, multi-agent experiment runners, and end-to-end systems that can take a vague research direction and output a reviewable manuscript — together with a [capability comparison matrix](#-capability-matrix), a [pipeline map](#️-research-automation-landscape), a [tool selection guide](#-how-to-choose-the-right-tool), and **[in-depth technical reports](reports/)** for the most impactful systems.
+Autonomous research systems have gone from weekend experiments to NeurIPS Spotlight papers in under two years. This repository maintains a high-signal curated catalogue of 40+ active projects — lightweight literature scrapers, multi-agent experiment runners, and end-to-end systems that can take a vague research direction and output a reviewable manuscript — together with a [capability comparison matrix](#-capability-matrix), a [pipeline map](#️-research-automation-landscape), a [tool selection guide](#-how-to-choose-the-right-tool), **[in-depth technical reports](reports/)** for the most impactful systems, and a separate **[broad discovery index](collections/broad-landscape.md)** for wider ecosystem coverage.
 
-**Latest Additions (2026-05-26):** Added AutoResearchClaw, InternAgent, OpenResearcher, SurveyX, and QUIT reports; expanded 2026 systems and benchmark coverage; promoted PaperQA2 and Open Deep Research to 🏆; promoted MedResearcher-R1 and AutoDidact to 🌟; refreshed report index to 39 reports.
+**Latest Additions (2026-05-26):** Added AutoResearchClaw, InternAgent, OpenResearcher, SurveyX, and QUIT reports; added a [Broad Auto-Research Collection](collections/broad-landscape.md) for wider ecosystem coverage; expanded 2026 systems and benchmark coverage; promoted PaperQA2 and Open Deep Research to 🏆; promoted MedResearcher-R1 and AutoDidact to 🌟; refreshed report index to 39 reports.
 
 </div>
 
@@ -50,6 +50,7 @@ Understanding *where* each tool fits in the research process is key to choosing 
 - [🧬 Domain-Specific Scientific Agents](#-domain-specific-scientific-agents)
 - [✍️ Idea Generation & Writing Assistants](#️-idea-generation--writing-assistants)
 - [🌱 Early-Stage & Watchlist](#-early-stage--watchlist)
+- [🌐 Broad Auto-Research Collection](#-broad-auto-research-collection)
 - [📐 Benchmarks & Evaluation Suites](#-benchmarks--evaluation-suites)
 - [🎓 Academic Surveys & Papers](#-academic-surveys--papers)
 - [🧾 In-Depth Analysis Reports](#-in-depth-analysis-reports)
@@ -196,6 +197,22 @@ The **Tier** column groups systems by overall impact and maturity — this same 
 
 ---
 
+## 🌐 Broad Auto-Research Collection
+
+The main tables above are intentionally selective. For wider coverage, the separate **[Broad Auto-Research Collection](collections/broad-landscape.md)** tracks verified-but-not-endorsed projects, papers, benchmarks, and research-adjacent infrastructure without diluting the curated recommendation layer.
+
+| Layer | What It Adds | Use It When |
+|-------|--------------|-------------|
+| End-to-End / AI Scientist Systems | Early, niche, paper-only, and emerging full-pipeline projects beyond the curated tables | You want maximum recall before choosing systems to inspect deeply |
+| Literature / Deep Research | Local deep research tools, RAG-heavy scientific QA, arXiv/MCP search servers, and private-document research stacks | You need practical retrieval/synthesis options beyond the flagship tools |
+| Experiment / Code / ML Automation | Autoresearch skills, kernel optimization loops, MCTS code evolution, and ML-agent benchmarks | You are comparing execution-heavy research agents |
+| Domain-Specific Science Automation | Chemistry, biology, physics, omics, drug discovery, and symbolic discovery systems | You want domain coverage rather than only general ML/CS tools |
+| Benchmarks & Infrastructure | Evaluation suites plus LangGraph, AutoGen, CrewAI, MCP, E2B, Haystack, LlamaIndex, and related building blocks | You are building or evaluating your own research agent stack |
+
+> **Rule of thumb:** README = curated recommendations and deep analysis; Broad Collection = discovery index and watchlist. Projects in the broad index are not automatically recommended for production use.
+
+---
+
 ## 📐 Benchmarks & Evaluation Suites
 
 > Principled evaluation frameworks for measuring the capabilities of autonomous research systems.
@@ -203,7 +220,7 @@ The **Tier** column groups systems by overall impact and maturity — this same 
 | Benchmark | Maintained By | What It Measures | Link |
 |-----------|--------------|------------------|------|
 | **SWE-Bench** | Princeton NLP | Software engineering task resolution on real GitHub issues | [github.com/princeton-nlp/SWE-bench](https://github.com/princeton-nlp/SWE-bench) |
-| **SWE-Bench Verified** | OpenAI | Human-verified subset of SWE-Bench (cleaner signal) | [openai.com/research](https://openai.com/research/swe-bench-verified) |
+| **SWE-Bench Verified** | OpenAI | Human-verified subset of SWE-Bench (cleaner signal) | [swebench.com](https://www.swebench.com/) |
 | **MLE-Bench** | OpenAI | ML engineering quality on Kaggle competition tasks | [github.com/openai/mle-bench](https://github.com/openai/mle-bench) |
 | **CORE-Bench** | — | Computational reproducibility of published research | — |
 | **AI-Scientist Eval** | SakanaAI | Paper quality via automated + human review | [AI-Scientist](https://github.com/SakanaAI/AI-Scientist) |
@@ -242,7 +259,7 @@ The **Tier** column groups systems by overall impact and maturity — this same 
 | 2024 | From Copilot to Pilot: Towards AI-Driven Autonomous Scientific Research | arXiv | Guo et al. | [arXiv:2409.14526](https://arxiv.org/abs/2409.14526) |
 | 2024 | Agent Laboratory: Using LLM Agents as Research Assistants | arXiv | Schmidgall et al. | [arXiv:2501.04227](https://arxiv.org/abs/2501.04227) |
 | 2024 | STORM: Assisting in Writing Wikipedia-like Articles From Scratch | NAACL | Shao et al. (Stanford) | [arXiv:2402.14207](https://arxiv.org/abs/2402.14207) |
-| 2024 | OpenScholar: Synthesizing Scientific Literature with Retrieval-Augmented LMs | Nature | Asai et al. | [Nature](https://www.nature.com/articles/s41586-024-08366-w) |
+| 2024 | OpenScholar: Synthesizing Scientific Literature with Retrieval-Augmented LMs | Nature | Asai et al. | [GitHub](https://github.com/AkariAsai/OpenScholar) |
 | 2024 | PaperQA2: Accurate Scientific QA through Iterative Literature Search | ICLR | Skarlinski et al. | [arXiv:2312.07559](https://arxiv.org/abs/2312.07559) |
 | 2025 | Towards Automated Research: A Survey of AI Agents for Scientific Discovery | arXiv | Various | — |
 | 2025 | The AI Scientist-v2: Workshop-Level AI Research Automation | arXiv | Lu et al. (SakanaAI) | [arXiv:2504.08066](https://arxiv.org/abs/2504.08066) |
