@@ -194,6 +194,7 @@ The **Tier** column groups systems by overall impact and maturity — this same 
 | **[NanoResearch](https://github.com/OpenRaiser/NanoResearch)**<br><sub>OpenRaiser · 2026</sub> | ![](https://img.shields.io/github/stars/OpenRaiser/NanoResearch?style=social) | Skill-based autonomous research assistant for CLI and Claude Code | Rapidly growing OpenClaw/Claude-skill ecosystem project; validation still emerging | — |
 | **[PaperForge](https://github.com/QJHWC/PaperForge)**<br><sub>QJHWC · 2026</sub> | ![](https://img.shields.io/github/stars/QJHWC/PaperForge?style=social) | Evidence intake, experiments, LaTeX writeup, and template migration | Useful writing/experiment workbench; still more engineering tool than validated scientist | — |
 | **[AutoResearch-SibylSystem](https://github.com/Sibyl-Research-Team/AutoResearch-SibylSystem)**<br><sub>Sibyl Research Team · 2026</sub> | ![](https://img.shields.io/github/stars/Sibyl-Research-Team/AutoResearch-SibylSystem?style=social) | Claude Code-native autonomous research with self-evolution | Meets star threshold but needs stronger external validation before main tables | — |
+| **[Agon](https://github.com/AutoResearch-Factory/Agon)**<br><sub>AutoResearch-Factory · 2026</sub> | ![](https://img.shields.io/github/stars/AutoResearch-Factory/Agon?style=social) | Prompt Economy: treats prompt engineering as engineering, maximizes ROI via reusable loops | Below 100★, but 18-role prompt surface vs 78-110 for comparable systems; deployed across 10+ disciplines | — |
 
 ---
 
@@ -246,6 +247,7 @@ The main tables above are intentionally selective. For wider coverage, the separ
 | **SGI-Bench** | InternScience | Scientific General Intelligence across deliberation, conception, action, and perception | [github.com/InternScience/SGI-Bench](https://github.com/InternScience/SGI-Bench) |
 | **ResearchClawBench** | InternScience | AI agents from re-discovery to new-discovery in automated research | [github.com/InternScience/ResearchClawBench](https://github.com/InternScience/ResearchClawBench) |
 | **ResearchTown** | UIUC | Multi-agent simulator for researcher communities, papers, reviews, and rebuttals | [github.com/ulab-uiuc/research-town](https://github.com/ulab-uiuc/research-town) |
+| **PerspectiveGap** | — | Multi-agent orchestration prompting quality via role-fragment assignment and prompt writing across 110 scenarios | [arXiv:2606.08878](https://arxiv.org/abs/2606.08878) · [GitHub](https://github.com/WhymustIhaveaname/PerspectiveGap) |
 
 > 💡 Contributions to this section are especially welcome — if you know of additional evaluation suites for research agents, please [open an issue](../../issues) or submit a PR.
 
@@ -263,6 +265,7 @@ The main tables above are intentionally selective. For wider coverage, the separ
 | 2024 | PaperQA2: Accurate Scientific QA through Iterative Literature Search | ICLR | Skarlinski et al. | [arXiv:2312.07559](https://arxiv.org/abs/2312.07559) |
 | 2025 | Towards Automated Research: A Survey of AI Agents for Scientific Discovery | arXiv | Various | — |
 | 2025 | The AI Scientist-v2: Workshop-Level AI Research Automation | arXiv | Lu et al. (SakanaAI) | [arXiv:2504.08066](https://arxiv.org/abs/2504.08066) |
+| 2026 | What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification | ResearchGate | Ren et al. | [project page](https://haizhaoyang.github.io/research/autoresearch-survey.html) |
 | 2025 | EvoScientist: Automated Scientific Discovery with Evolvable Multi-Agent Collaboration | ICAIS 2025 Best Paper | EvoScientist Team | — |
 | 2025 | MLGym: A New Framework and Benchmark for Advancing AI Research Agents | arXiv | Nathani et al. (Meta) | [arXiv:2502.14499](https://arxiv.org/abs/2502.14499) |
 | 2025 | SciAgents: Accelerating Scientific Discovery with Multi-Agent Intelligent Graph Reasoning | Advanced Materials | Buehler et al. (MIT) | — |
